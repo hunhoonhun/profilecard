@@ -12,7 +12,7 @@ HTML, CSS, JavaScript 파일을 분리하고 좋아요, 연락하기, 테마 전
 
 ## 배포 링크
 
-- GitHub Pages: 배포 전
+- GitHub Pages: https://hunhoonhun.github.io/profilecard/
 
 ## 담긴 내용
 
